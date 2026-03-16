@@ -1,0 +1,11 @@
+{
+  "name": "pi-library",
+  "version": "1.0.0",
+  "description": "The Library for Pi — private-first distribution of skills, agents, and prompts across devices and teams",
+  "pi": {
+    "extensions": ["extension.ts"],
+    "skills": ["skills/library"]
+  },
+  "keywords": ["pi", "library", "skills", "agents", "distribution", "catalog"],
+  "license": "MIT"
+}
